@@ -1,2 +1,3 @@
-# prime-fitness-tracker-mwro
-Automated issue comment bot repository
+# Prime Fitness Tracker Mwro
+
+Automated issue comment bot repository.
